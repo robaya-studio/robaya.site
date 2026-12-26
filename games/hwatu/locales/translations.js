@@ -73,7 +73,7 @@ window.hwatuTranslations = {
     // Privacy Policy
     hwatuPrivacyTitle: "Privacy Policy - Hwatu",
     privacyTitle: "Privacy Policy",
-    privacyLastUpdated: "Version 1.6.0 — last updated: 21 December 2026",
+    privacyLastUpdated: "Version 1.6.0 — last updated: 26 December 2026",
     privacyIntroduction: "1. Introduction",
     privacyIntro: "This Privacy Policy explains how I, Arkadiy Tsoy (hereinafter \"Developer,\" \"I,\" or \"my\"), collect, use, and protect your personal information when you use the mobile game \"Hwatu\" (hereinafter \"Game\") on iOS and Android. I comply with the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA/CPRA). By using the Game, you agree to the terms of this Privacy Policy.",
     privacyDataCollection: "2. Information I Collect",
@@ -304,7 +304,7 @@ window.hwatuTranslations = {
     // Privacy Policy
     hwatuPrivacyTitle: "Политика конфиденциальности - Хато",
     privacyTitle: "Политика конфиденциальности",
-    privacyLastUpdated: "Версия 1.6.0 — последнее обновление: 21 декабря 2026",
+    privacyLastUpdated: "Версия 1.6.0 — последнее обновление: 26 декабря 2026",
     privacyIntroduction: "1. Введение",
     privacyIntro: "Настоящая Политика конфиденциальности объясняет, как я, Аркадий Цой (далее — \"Разработчик\", \"я\"), собираю, использую и защищаю вашу персональную информацию при использовании мобильной игры \"Хато\" (далее — \"Игра\") на iOS и Android. Я соблюдаю Общий регламент по защите данных (GDPR) и Закон о конфиденциальности потребительских данных Калифорнии (CCPA/CPRA). Используя Игру, вы соглашаетесь с условиями настоящей Политики.",
     privacyDataCollection: "2. Какие данные я собираю",
